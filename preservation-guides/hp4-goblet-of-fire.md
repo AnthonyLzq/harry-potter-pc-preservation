@@ -11,6 +11,8 @@ that both need wrappers.
 
 ## Source used
 
+**Verified primary source:** [`04_Harry-Potter-and-the-Goblet-of-Fire_Win_EN_Repack.zip`](https://archive.org/download/harry-potter-pc-preservation-pack/04_Harry-Potter-and-the-Goblet-of-Fire_Win_EN_Repack.zip) in the [Harry Potter PC Preservation Pack](https://archive.org/details/harry-potter-pc-preservation-pack), SHA-256 `270588bd138f60da989d87515857944603c82c007cf50c618a6d2d42ef525d28` verified against the original distribution.
+
 MyAbandonware, MagiPack repack (`/download/mjeo-...`, "with fix for 16:9
 displays"), ZIP `Harry-Potter-and-the-Goblet-of-Fire_Win_EN-Repack.zip`,
 1,023,164,865 bytes. The repack's `gof_f.exe` is already patched (widescreen fix).

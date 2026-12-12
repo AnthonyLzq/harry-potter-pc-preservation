@@ -5,6 +5,8 @@
 
 ## Source used
 
+**Verified primary source:** [`01_Harry-Potter-and-the-Sorcerer-s-Stone_Win_EN_Repack.zip`](https://archive.org/download/harry-potter-pc-preservation-pack/01_Harry-Potter-and-the-Sorcerer-s-Stone_Win_EN_Repack.zip) in the [Harry Potter PC Preservation Pack](https://archive.org/details/harry-potter-pc-preservation-pack), SHA-256 `d92de47186e9ccc8f9616a18e3fe17742e66f89f9f1d12197d0f4d28058fb874` verified against the original distribution.
+
 MyAbandonware, MagiPack repack (`/download/mjcp-...`), ZIP
 `Harry-Potter-and-the-Sorcerer-s-Stone_Win_EN_Repack.zip`, 271,662,225 bytes.
 The repack bundles dgVoodoo (60 FPS cap), a resolution tool and the no-CD patch.

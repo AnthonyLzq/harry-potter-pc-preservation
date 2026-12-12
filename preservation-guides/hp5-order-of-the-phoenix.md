@@ -10,6 +10,8 @@ the two RenderWare-era hazards from Goblet of Fire have a purpose-built fix.
 
 ## Source used
 
+**Verified primary source:** [`05_Harry-Potter-and-the-Order-of-the-Phoenix_Win_EN-RU_Repack.zip`](https://archive.org/download/harry-potter-pc-preservation-pack/05_Harry-Potter-and-the-Order-of-the-Phoenix_Win_EN-RU_Repack.zip) in the [Harry Potter PC Preservation Pack](https://archive.org/details/harry-potter-pc-preservation-pack), SHA-256 `77679b3137f0863ae8008f816e2801f88f164a7db87d0363cb181e8a1759e2bb` verified against the original distribution.
+
 MyAbandonware, R.G. Catalyst repack (`/download/mjdg-...`, English & Russian), ZIP
 `Harry-Potter-and-the-Order-of-the-Phoenix_Win_EN-RU_Repack.zip`, 1,868,583,714
 bytes. No MagiPack repack exists for this game.

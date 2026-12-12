@@ -5,6 +5,8 @@
 
 ## Source used
 
+**Verified primary source:** [`03_Harry-Potter-and-the-Prisoner-of-Azkaban_Win_EN_Repack.zip`](https://archive.org/download/harry-potter-pc-preservation-pack/03_Harry-Potter-and-the-Prisoner-of-Azkaban_Win_EN_Repack.zip) in the [Harry Potter PC Preservation Pack](https://archive.org/details/harry-potter-pc-preservation-pack), SHA-256 `0adff99d1697ca5766b2c30311235a66ef7caa27a2a52be92527c35137847135` verified against the original distribution.
+
 MyAbandonware, MagiPack repack (`/download/mjd3-...`), ZIP
 `Harry-Potter-and-the-Prisoner-of-Azkaban_Win_EN_Repack.zip`, 393,032,208 bytes.
 Executables: `system\hppoa.exe`, `ResolutionTool\HPSettings.exe`.

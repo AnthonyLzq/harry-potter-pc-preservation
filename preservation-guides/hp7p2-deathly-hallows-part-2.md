@@ -11,6 +11,8 @@ with in-game controller configuration.
 
 ## Source used
 
+**Verified primary source:** [`08_Harry-Potter-and-the-Deathly-Hallows-Part-2_Win_EN-RU_Repack.zip`](https://archive.org/download/harry-potter-pc-preservation-pack/08_Harry-Potter-and-the-Deathly-Hallows-Part-2_Win_EN-RU_Repack.zip) in the [Harry Potter PC Preservation Pack](https://archive.org/details/harry-potter-pc-preservation-pack), SHA-256 `3494b367230af4c71552e07c7d9cc051f785cd8615b0f345d120f4b9e939b85a` verified against the original distribution.
+
 MyAbandonware, R.G. Catalyst repack (`/download/mjed-...`, English & Russian), ZIP
 `Harry-Potter-and-the-Deathly-Hallows-Part-2_Win_EN-RU_Repack.zip`,
 4,616,221,768 bytes. Installed size ~6.4 GB: `pc\hp8.exe` (the game lives in the
