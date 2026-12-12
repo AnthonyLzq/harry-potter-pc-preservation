@@ -9,9 +9,8 @@ on Archive.org, together with this same documentation set.
 ## Contents
 
 - `preservation-guides/` — per-game guides (source, problems-and-fixes table,
-  final configuration, notes) plus the series index; includes guides for
-  Disney's Hercules (1997) and Tarzan (1999) and the Steam Input layouts
-  (screenshots in `layouts/`, direct-import `.vdf` files in `steam-layouts/`).
+  final configuration, notes) plus the series index; the HP4 Steam Input
+  layout screenshot lives in `preservation-guides/layouts/hp4.png`.
 - `configs/` — ready-to-use text configuration presets for HP1–HP6, with the
   exact destination of every file on a fresh install (see `configs/README.md`).
 - `CHECKSUMS.txt` — SHA-256 of the eight repack installers, using their
