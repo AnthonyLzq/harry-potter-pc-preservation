@@ -32,6 +32,8 @@ Repack note: **do not uncheck the DirectX box** inside the ResolutionTool.
 
 ## Final working configuration
 
+> **External controller (PS3):** layouts are saved per controller, so select this one for the PS3 pad as well. Setup and button names: [Playing with a PS3 controller](https://www.anthonylzq.dev/preservation/external-controller-ps3/).
+
 - Windowed/fullscreen native 1920x1080; windowed viewport 640x480 only as fallback
 - Config actually lives in `%USERPROFILE%\Documents\Harry Potter and the
   Prisoner of Azkaban\hppoa.ini` + `User.ini` — the game folder's `Default.ini`

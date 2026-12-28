@@ -34,6 +34,8 @@ Executable: `system\Game.exe`. Repack constraints worth keeping:
 
 ## Final working configuration
 
+> **External controller (PS3):** layouts are saved per controller, so select this one for the PS3 pad as well. Setup and button names: [Playing with a PS3 controller](https://www.anthonylzq.dev/preservation/external-controller-ps3/).
+
 - `Default.ini`: `StartupFullscreen=True`, `FullscreenViewportX/Y=1920/1080`,
   `FullscreenColorBits=32`, all render devices `D3DDrv.D3DRenderDevice`
 - Backups kept as `Default.ini.bak` / `.windowed.bak` / `.renderfix.bak` /

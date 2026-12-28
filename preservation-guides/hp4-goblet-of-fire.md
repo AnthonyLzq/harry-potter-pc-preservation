@@ -49,6 +49,8 @@ Game folder:
 
 ## Community layout (shared)
 
+> **External controller (PS3):** layouts are saved per controller, so select this one for the PS3 pad as well. Setup and button names: [Playing with a PS3 controller](https://www.anthonylzq.dev/preservation/external-controller-ps3/).
+
 The complete layout is **shared with the Steam community**: in Steam, open the
 game's **Controller Settings → Load new Layout → Community Layouts** and look for
 **"Harry Potter and the Globet of Fire - Xbox Rog Ally X" by xdxdxd** (first in the
