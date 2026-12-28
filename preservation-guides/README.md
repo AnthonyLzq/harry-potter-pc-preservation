@@ -43,6 +43,8 @@ VirusTotal profile is crack/keygen, not stealer).
 
 ## Credits
 
+- **HPEngine** by Artem Nikonov — open-source engine reimplementation for Harry Potter 1 (and 2):
+  the recommended path for HP1.
 - **dgVoodoo 2** by Dege — D3D9 borderless output that avoids exclusive
   mode-set hangs (HP4).
 - **dxwrapper** by Elisha Riedlinger — used as `dsound.dll` to restore DirectSound
