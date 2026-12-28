@@ -14,12 +14,13 @@ The repack bundles dgVoodoo (60 FPS cap), a resolution tool and the no-CD patch.
 ## HPEngine — recommended path
 
 [HPEngine](https://github.com/artemnikonov/hpengine) is an open-source (GPL-3.0) reimplementation
-of the Unreal Engine 1 engine behind Harry Potter 1 and 2, by Artem Nikonov. It runs the game's
-own maps, scripts, textures, sounds and music from a copy you own — no game data is included —
-natively on 64-bit Windows, Linux and macOS, without a CD or SafeDisc check. Widescreen at any
-resolution, up to 120 FPS (the game logic stays at 60 Hz) and native gamepad support are built in.
+of the Unreal Engine 1 engine behind the first three Harry Potter PC games (1, 2 and 3), by Artem
+Nikonov. It runs the game's own maps, scripts, textures, sounds and music from a copy you own — no
+game data is included — natively on 64-bit Windows, Linux and macOS, without a CD or SafeDisc check.
+Widescreen at any resolution, up to 120 FPS (the game logic stays at 60 Hz) and native gamepad
+support are built in.
 
-1. Download `HPEngine-win-x64.zip` from the [releases](https://github.com/artemnikonov/hpengine/releases) (v1.3.0 tested) and unpack it into an empty folder.
+1. Download `HPEngine-win-x64.zip` from the [releases](https://github.com/artemnikonov/hpengine/releases) (v1.3.0 tested; upstream is at v1.5.4) and unpack it into an empty folder.
 2. Run `HPEngine Launcher.exe` → **Harry Potter 1** tab → add your copy (installed game folder, CD or
    installer) → **Install** → **Play**. Without the launcher: `HPEngine\HP1Setup <game folder>`, then
    `HPEngine\HPEngine`.
