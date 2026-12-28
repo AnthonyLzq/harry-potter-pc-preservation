@@ -20,7 +20,7 @@ game data is included — natively on 64-bit Windows, Linux and macOS, without a
 Widescreen at any resolution, up to 120 FPS (the game logic stays at 60 Hz) and native gamepad
 support are built in.
 
-1. Download `HPEngine-win-x64.zip` from the [releases](https://github.com/artemnikonov/hpengine/releases) (v1.3.0 tested; upstream is at v1.5.4) and unpack it into an empty folder.
+1. Download `HPEngine-win-x64.zip` from the [releases](https://github.com/artemnikonov/hpengine/releases) (v1.5.4 tested) and unpack it into an empty folder.
 2. Run `HPEngine Launcher.exe` → **Harry Potter 1** tab → add your copy (installed game folder, CD or
    installer) → **Install** → **Play**. Without the launcher: `HPEngine\HP1Setup <game folder>`, then
    `HPEngine\HPEngine`.
@@ -31,7 +31,7 @@ Notes:
 
 - The MagiPack repack is classified as a modified re-release (`MODDED_EN` — its NoDVD is not the
   retail one) and shows a benign warning; on the ROG Ally X it played 35+ minutes with wand aiming
-  and spell casting intact.
+  and spell casting intact (tested on v1.3.0 and v1.5.4).
 - Saves from the original engine cannot be loaded by HPEngine.
 - HPEngine identifies the edition by SHA-1 hashes: US 1.53 is the reference build, UK 1.1 and the
   Russian EA release are supported.
